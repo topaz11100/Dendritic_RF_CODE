@@ -1,0 +1,17 @@
+# Python 관련 무시 파일
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 가상환경 폴더 (사용하는 이름에 맞춰 추가)
+venv/
+env/
+.env
+.venv/
+
+# IDE 설정 파일 (필요시)
+.vscode/
+.idea/
+
+# 이미 저장된 가중치
+*.pth
